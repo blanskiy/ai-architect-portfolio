@@ -20,6 +20,15 @@
 
 ---
 
+## 🔬 Featured: ICM on Databricks benchmark
+
+Does ICM (Interpretable Context Methodology) make AI agents on Azure Databricks better, cheaper or faster?
+An open, reproducible study comparing Genie Agents and Claude code agents with and without ICM.
+
+➡️ [icm-databricks-benchmark](https://github.com/blanskiy/icm-databricks-benchmark)
+
+---
+
 ## 🏗️ Architecture
 
 ```
